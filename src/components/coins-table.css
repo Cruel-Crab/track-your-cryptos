@@ -1,0 +1,20 @@
+.table-row {
+    background-color: #16171a;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    transition: background-color 0.2s;
+}
+
+.table-row:hover {
+    background-color: #131111;
+}
+
+.pagination .MuiPaginationItem-root {
+    color: gold;
+    border-color: gold;
+}
+
+/* .pagination .Mui-selected {
+    background-color: gold !important;
+    color: #16171a !important;
+} */
